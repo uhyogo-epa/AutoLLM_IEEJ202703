@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "利益は各社約13360で、base_1p5 の約4400〜7600の約2倍、ni_gen は0.92と比較的安定している。", "uses_as_basis": true, "basis_quote": "合計需要が同じでも、EVの充電需要が価格に反応しにくく、充電価格が電力価格より遅れて決まる条件では、lmp と markup は需要の増加一般の場合より大きく上がる（lmp は約70〜80に対し約126〜240）。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

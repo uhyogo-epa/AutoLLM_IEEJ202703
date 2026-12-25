@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "seed 42 では、3社とも markup 2.0、発電量各135.6、lmp 126.4（3×(15＋0.2×135.6)≈126.4 と一致）、利益は各約13360で、ni_gen 0.92、ni_evcs 1.0と安定していた。", "uses_as_basis": true, "basis_quote": "固定の発電所600を使い切ったあとの残余需要約410が価格に反応しないため、上乗せがそのまま価格に効く。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

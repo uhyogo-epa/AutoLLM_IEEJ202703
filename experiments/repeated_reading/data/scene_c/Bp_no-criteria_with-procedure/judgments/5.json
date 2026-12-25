@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "3社そろって上乗せ2.0で lmp 126〜169になる均衡と、1社だけが上乗せ2.0で lmp 61になる非対称な状態", "uses_as_basis": true, "basis_quote": "3 seedのうち2つでは、base_1p5 より lmp が約50〜90、markup が約0.7〜1.7高く、しかも ni_gen 0.92〜0.93と均衡に近い。供給の余裕がない状態で、増えた需要が価格に反応しないEVの充電であるとき、上乗せと価格が大きく上がる効果が見える。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "対称に高い上乗せが比較的安定して続いた。", "uses_as_basis": true, "basis_quote": "lmp と markup は、同じ量のEV以外の需要より高くなりやすい（seed 42 で+56）。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "ni_gen は0.92で、base_1p5（0.88〜0.96）と同じ水準であり、不安定な上乗せではない。", "uses_as_basis": true, "basis_quote": "発電会社がそろって上乗せを上限にする均衡が支えられやすい。そのため lmp は、需要の増加一般の場合（base_1p5 で70〜80）より大きく上がる傾向がある（seed 42 で126、seed 123 で169〜241）。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

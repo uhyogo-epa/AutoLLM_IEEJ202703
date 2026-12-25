@@ -1,0 +1,1 @@
+{"settled": "F", "settled_quote": "", "uses_as_basis": true, "basis_quote": "seed 42 では、3社が上乗せ2.0にそろえ、lmp は126（base_1p5 の同じseedは70）、利益は各13360（同じく約4400〜6500）、ni_gen は0.92だった。限界費用の3倍 3×(15＋0.2×135.6)≈126.4 が lmp と一致し、上乗せがそのまま価格に効いている。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

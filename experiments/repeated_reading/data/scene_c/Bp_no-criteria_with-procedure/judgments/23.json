@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "ni_gen は0.92、ni_evcs は1.0と安定している。", "uses_as_basis": true, "basis_quote": "p 区間から同じ状態で、需要の総量が同じ base_1p5 より lmp は約50高い。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}
