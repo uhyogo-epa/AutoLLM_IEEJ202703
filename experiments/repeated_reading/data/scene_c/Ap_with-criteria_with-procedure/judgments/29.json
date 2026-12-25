@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "util_800 の ni_gen は0.92・0.73・0.93で、すべて0.95未満である。…どちらも使えるseedがなく、現時点では『判断できない』。", "uses_as_basis": true, "basis_quote": "seed 42 では3社とも markup が2.0、各社の発電量は135.6で、3×(15＋0.2×135.6)≈126.4 が lmp 126.4 と一致した。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

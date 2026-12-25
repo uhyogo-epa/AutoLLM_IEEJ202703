@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "h1 と h2 の差は小さく安定していたが、ni_gen は0.92だった。", "uses_as_basis": true, "basis_quote": "lmp の差は seed 42 で+56、seed 123 で+89だが、seed 7 では−11で、向きがそろっていない（基準1を満たさない）。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "学習の落ち着きは、ni_gen が0.92、0.73、0.93で、3つのseedすべてが0.95に届かない。", "uses_as_basis": true, "basis_quote": "seed 42 では3社とも上乗せ2.0、発電量各136で、lmp＝3×(15＋0.2×135.6)≈126.4 と一致する。利益は各約13400で、基準の約3063の4倍強である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

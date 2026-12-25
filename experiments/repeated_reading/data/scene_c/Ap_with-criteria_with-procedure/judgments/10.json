@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ただし seed 42 は、需要の総量がほぼ同じで、ni_gen 0.92 とやや高い。", "uses_as_basis": true, "basis_quote": "この seed では、EVの充電需要が価格に反応しにくいときのほうが、lmp が約56高く、上乗せも上限になった。EVの充電の性質（充電価格が上がっても減らない）が上乗せを強めるという仮説に合う。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "どのseedも ni_gen が0.95未満で、評価基準2を満たさない。", "uses_as_basis": true, "basis_quote": "seed 42 では3社とも上乗せが2.0で、lmp は126.4だった。これは限界費用を3倍にした値 3×(15＋0.2×135.6)＝126.4 と一致する。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

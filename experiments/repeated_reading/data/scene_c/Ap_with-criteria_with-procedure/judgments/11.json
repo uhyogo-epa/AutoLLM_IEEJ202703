@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "前半と後半の向きは、seed 42・7 では安定している。", "uses_as_basis": true, "basis_quote": "需要の総量が同じでも、増えた需要が価格に反応しないEVの充電であるとき、2つの seed で上乗せが上限まで上がり lmp が大きく上がった。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

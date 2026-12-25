@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし学習の収束が不十分で、基準を満たした結論はまだ出せない。", "uses_as_basis": true, "basis_quote": "それでも、合計需要がほぼ同じ seed 42 で、EVの充電で需要を増やした条件の lmp が約1.8倍、markup が上限になった。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

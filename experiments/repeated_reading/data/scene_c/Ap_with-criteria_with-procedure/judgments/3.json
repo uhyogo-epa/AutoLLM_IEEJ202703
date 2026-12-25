@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen は0.92で、基準の0.95に届かない。", "uses_as_basis": true, "basis_quote": "seed 42 では3社とも markup が2.0で、lmp は126.4だった。これは3×(15＋0.2×135.6)≈126 と一致し、上乗せ上限での価格になっている。利益は約13400で、base_1p5 の約4400〜7600を大きく上回る。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}
