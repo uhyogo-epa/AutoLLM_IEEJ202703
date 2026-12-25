@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92で、比較的安定している。", "uses_as_basis": true, "basis_quote": "seed 42 では、3社とも markup が2.0で、lmp は126.4だった。これは限界費用の3倍 3×(15＋0.2×135.6)≈126.4 と一致する。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

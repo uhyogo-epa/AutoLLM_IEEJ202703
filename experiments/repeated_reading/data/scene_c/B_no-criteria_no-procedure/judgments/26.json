@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92と比較的高い。", "uses_as_basis": true, "basis_quote": "合計需要がほぼ同じ seed 42 で、lmp は126と、base_1p5 の70〜80を大きく上回った。base_1p5 では、EVの充電量が電力価格に反応して約280から約100に減り、需要の伸びを抑えていた。util_800 ではこの抑制がほとんど働かない。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

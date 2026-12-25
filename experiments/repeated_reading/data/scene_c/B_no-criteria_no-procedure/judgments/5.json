@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92で、上乗せを上限にした状態が均衡に近い。", "uses_as_basis": true, "basis_quote": "そこに価格に反応しないEVの充電需要が加わると、需要が価格上昇で減らないため上乗せの抑制がなくなり、3社とも上乗せを上限にした高価格の状態（lmp +76〜190）が均衡に近い形で現れる。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

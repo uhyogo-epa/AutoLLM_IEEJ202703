@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92と高く、対称な高い上乗せの状態が比較的安定している。", "uses_as_basis": true, "basis_quote": "2つの seed では lmp と markup がかなり高く、1つの seed では低い。base_1p5 では、電力価格の上昇に応じてEVの充電が減り、需要を和らげる働きがあった。util_800 ではその働きがないため、上乗せが価格に効きやすいと考えられる。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

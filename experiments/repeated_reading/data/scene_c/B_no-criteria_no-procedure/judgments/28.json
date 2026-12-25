@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92と比較的高く、上乗せが実際に価格を動かして利益を生んでいる。", "uses_as_basis": true, "basis_quote": "合計需要をそろえても、EVの充電需要で需要を増やした場合は、3つのseedのうち2つで lmp と markup が base_1p5 より大きく上がった（lmp は+50〜+90）。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

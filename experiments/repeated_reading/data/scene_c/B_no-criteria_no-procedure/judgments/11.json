@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92と高く、残余需要（約1009−950≈59）が正なので、そろって上乗せする状態が比較的安定している。", "uses_as_basis": true, "basis_quote": "3 seed 中2つで3社とも上乗せが上限2.0になり、lmp は base_1p5 より大きく上がった（126、169〜240）。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

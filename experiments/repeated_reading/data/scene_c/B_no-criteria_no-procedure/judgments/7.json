@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92と比較的高い。", "uses_as_basis": true, "basis_quote": "暫定的な答え：残余需要が正になる状態では、EVの充電需要が価格に反応しない場合、上乗せが上限に張り付き、lmp は EV以外の需要の場合（70〜80）より大きく上がりやすい（126〜240）。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

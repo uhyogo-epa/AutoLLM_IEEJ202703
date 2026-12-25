@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92で、比較的安定している。", "uses_as_basis": true, "basis_quote": "需要の総量を同じにしても、EVの充電で需要を足した条件では、seed 2つで上乗せが上限2.0に張り付いた。EV以外の需要を足した base_1p5 では、EVが価格に反応して充電量を約100に減らし、上乗せは0.3〜1.3にとどまった。EVの充電の価格への反応の弱さと、特定の充電所への集中が上乗せを強める、というEVに固有の効果を示唆する。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

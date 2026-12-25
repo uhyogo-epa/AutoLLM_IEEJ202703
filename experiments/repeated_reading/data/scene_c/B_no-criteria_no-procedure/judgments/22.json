@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92、ni_evcs は1.0と比較的安定している。", "uses_as_basis": true, "basis_quote": "同じ程度の需要をEVの充電で加えると、seed 42・123 では lmp と markup の上昇が base_1p5 よりはるかに大きかった。原因は、EVの需要が価格に反応しないことと、充電所の価格の振動による需要の集中である。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

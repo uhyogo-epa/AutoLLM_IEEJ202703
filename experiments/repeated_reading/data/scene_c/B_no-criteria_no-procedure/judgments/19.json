@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "上乗せは利益を生む比較的安定した状態であり、fixbid_80_util_800 の seed 42（上乗せが価格を動かさず損をしていた）とは性質が違う。", "uses_as_basis": true, "basis_quote": "上乗せ2倍の限界費用 3×(15＋0.2×135.6)≈126 と一致し、上乗せがそのまま価格を決めている。利益は各社約13360で、base_1p5 の約4400〜7600や基準の約3063を大きく上回る。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}
