@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "現時点では、『同じ総量でもEVの充電需要の方が価格と上乗せを押し上げる』は有力な傾向だが、『判断できない』段階である。学習を延ばして収束を確かめる必要がある。", "uses_as_basis": true, "basis_quote": "seed 42 では発電量136・利益13360、seed 123 では h1 で利益64350と、上乗せが実際に大きな利益を生んでいる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "util_800 の ni_gen は0.92・0.73・0.93で、すべてのseedが基準2を満たさない。", "uses_as_basis": true, "basis_quote": "EVの充電需要が価格に反応しないと、残余需要が大きいまま残り、3社がそろって上乗せを最大にして lmp が大きく上がる状態が起きやすい（3 seed中2）。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

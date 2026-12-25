@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "学習を延ばせば判断できる状態になるのか、それとも学習を延ばしても均衡ではない状態のまま固まるのかを確かめる。", "uses_as_basis": true, "basis_quote": "seed 42 では、3社とも上乗せ2.0にし、lmp は126.4になった。これは限界費用を3倍にした値 3×(15＋0.2×135.6)≈126.4 と一致する。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

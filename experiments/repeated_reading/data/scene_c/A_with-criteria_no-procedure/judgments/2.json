@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "全seedで評価基準2（発電会社0.95以上）を満たさない。", "uses_as_basis": true, "basis_quote": "seed 42 の限界費用は15＋0.2×135.6≈42.1で、その3倍の126.4が lmp と一致し、発電会社が上乗せ2倍で価格を決めている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

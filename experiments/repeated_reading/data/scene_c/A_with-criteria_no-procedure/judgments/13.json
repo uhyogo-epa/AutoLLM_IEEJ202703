@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.92で、これまでの『そろって上乗せ』の状態の中では最も均衡に近い。", "uses_as_basis": true, "basis_quote": "価格に反応しないEVの充電需要がある条件（util_800）で、上乗せ2.0と lmp の大幅な上昇が2つのseedに出た。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

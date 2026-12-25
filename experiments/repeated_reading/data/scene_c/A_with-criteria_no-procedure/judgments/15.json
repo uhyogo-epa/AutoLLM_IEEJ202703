@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "さらに ni_gen は3つの seed すべてで0.95未満、seed 123 は ni_evcs も0.80未満で、評価基準2を満たす seed がない。（中略）したがって評価基準上は『判断できない』。", "uses_as_basis": true, "basis_quote": "EVの支払意思を高めると、充電量が減らず、上乗せ2.0と lmp 120〜240という極端な状態が2つの seed で現れた。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

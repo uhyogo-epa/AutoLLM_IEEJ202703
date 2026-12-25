@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし向きがseedで分かれ、学習も収束していないので、EVに固有の効果とはまだ言えない。", "uses_as_basis": true, "basis_quote": "seed 42 の lmp 126.4 は、限界費用の3倍 3×(15＋0.2×135.6)≈126 と一致し、3社がそろって上乗せを上限にした価格になっている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

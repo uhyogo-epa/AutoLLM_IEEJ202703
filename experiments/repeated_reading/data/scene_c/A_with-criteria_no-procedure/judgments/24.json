@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "util_800 は ni_gen が0.92・0.73・0.93で、全seedが不合格である。", "uses_as_basis": true, "basis_quote": "『EVの充電需要（価格にほとんど反応しない需要）があると、同じ総需要でも lmp と markup がより大きく上がる』という見方は、seed 42 と seed 123 では示唆されるものの、現時点では『判断できない』。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

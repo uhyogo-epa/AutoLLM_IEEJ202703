@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、評価基準を当てはめると判断できない。ni_gen は seed 42 で0.92、seed 7 で0.73、seed 123 で0.93と、すべて0.95未満である。", "uses_as_basis": true, "basis_quote": "util_800 ではEVの充電需要が価格にほとんど反応しないため、残余需要が大きいまま残り、3社がそろって上乗せを上限にできた。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

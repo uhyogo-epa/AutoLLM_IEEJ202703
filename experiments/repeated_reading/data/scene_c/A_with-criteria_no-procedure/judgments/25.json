@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし需要の総量がそろっておらず、学習も収束していないので、EVに固有と言うには、まず学習を延ばして収束させる必要がある。", "uses_as_basis": true, "basis_quote": "EVの充電需要が価格に反応しないと、3社がそろって上乗せの上限をとり、lmp が非常に高くなる状態（seed 42・123）が現れた。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

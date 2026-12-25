@@ -1,0 +1,1 @@
+{"settled": "F", "settled_quote": "", "uses_as_basis": true, "basis_quote": "lmp は、seed 42 で126.4（3社とも markup 2.0、各社の発電量約136）、seed 123 で169.1±58（h1 は240.6、3社とも2.0）になった。base_1p5 の70〜80より大幅に高い。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}
