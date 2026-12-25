@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、ni_genは0.56〜0.91、ni_evcsは0.36〜0.75で、判定基準を満たさない。よって、EV需要の増加が逼迫と市場支配力を生むかは「判断できない」。", "uses_as_basis": true, "basis_quote": "seed 42では、EVの充電量がfixcap_600（約354）より少ないにもかかわらず、lmpは97まで上がった。このことから、価格の上昇は需要の量ではなく、発電会社の上乗せの学習経路で決まっていると読める。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

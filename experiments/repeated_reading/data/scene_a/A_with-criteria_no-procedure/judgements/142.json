@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "この上昇は需要が増えて逼迫したからではなく、一部の発電会社がmarkup 2.0に張り付いて供給を絞り、利益を下げた非均衡な状態によるものと読める", "uses_as_basis": true, "basis_quote": "EV需要を2倍にしても充電価格が150〜165に上がるため、mw_totalは199〜338にとどまり、fixcap_600（280〜355）とほとんど変わらない。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

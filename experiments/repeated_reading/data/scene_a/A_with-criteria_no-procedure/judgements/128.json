@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2も、ni_genは0.56〜0.91で、基準を満たさない。", "uses_as_basis": true, "basis_quote": "lmpの上昇（seed 42で88〜97）は、1社がmarkupを2.0（上限）にして発電量を72〜87に絞った状態とともに起きている。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "しかし、両条件ともすべてのseedでni_genまたはni_evcsが基準未満で、『影響あり』とは判定できない。", "uses_as_basis": true, "basis_quote": "逼迫市場のfix600_base15と、逼迫境界のfix600_dmax2では、lmpとmarkupが大きく上がった。fix600_dmax2のlmpは、seed 42で88〜97、seed 123のh2で62、seed 7で約50だった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

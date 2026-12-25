@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen は0.56〜0.91で、すべてのseedが基準外のため「判断できない」。markup が2.0に張り付いて発電量が8〜30しかない会社があり、収束していない学習の跡と見られる。", "uses_as_basis": true, "basis_quote": "価格と上乗せ率は、需要の量そのものではなく、固定の発電所が上限に達するかどうかで段階的に変わる。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

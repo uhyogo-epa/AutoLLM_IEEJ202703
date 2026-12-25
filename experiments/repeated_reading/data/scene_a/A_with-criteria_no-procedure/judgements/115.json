@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen が低いことから、これは安定した均衡ではなく、学習が偏った状態にとどまった結果と読む。", "uses_as_basis": true, "basis_quote": "それでも lmp が上がったのは、EV需要が増えたからではない。一部の発電会社が markup 2.0 で発電を絞り（発電量が約8〜80）、固定の発電所が上限に達したためである。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

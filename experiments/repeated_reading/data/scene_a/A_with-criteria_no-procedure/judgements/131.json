@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2では、lmpが上がるseedもあるが、全seedで学習が落ち着いておらず、評価基準上は判断できない。", "uses_as_basis": true, "basis_quote": "これは物理的な逼迫ではなく、発電会社の発電量削減（各社72〜115）による価格上昇を示唆している。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

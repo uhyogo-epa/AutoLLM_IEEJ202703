@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "markup 2.0に張り付いており ni_gen が0.56〜0.91と低いため、需要増ではなく学習の不安定さで生じたと読む。", "uses_as_basis": true, "basis_quote": "それでも seed 42 で lmp が88〜97に上がったが、markup 2.0に張り付いており ni_gen が0.56〜0.91と低いため、需要増ではなく学習の不安定さで生じたと読む。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}
