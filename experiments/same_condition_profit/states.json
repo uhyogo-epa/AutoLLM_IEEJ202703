@@ -1,0 +1,110 @@
+[
+ {
+  "tag": "cap600_util800_ep300_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "utility_coefficient": 800
+  },
+  "episodes": 300,
+  "seed": 42
+ },
+ {
+  "tag": "cap600_util800_ep300_seed123",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "utility_coefficient": 800
+  },
+  "episodes": 300,
+  "seed": 123
+ },
+ {
+  "tag": "cap600_util800_ep450_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "utility_coefficient": 800
+  },
+  "episodes": 450,
+  "seed": 42
+ },
+ {
+  "tag": "cap600_util800_ep450_seed123",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "utility_coefficient": 800
+  },
+  "episodes": 450,
+  "seed": 123
+ },
+ {
+  "tag": "cap600_util800_ep600_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "utility_coefficient": 800
+  },
+  "episodes": 600,
+  "seed": 42
+ },
+ {
+  "tag": "cap600_util800_ep600_seed123",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "utility_coefficient": 800
+  },
+  "episodes": 600,
+  "seed": 123
+ },
+ {
+  "tag": "cap600_util800_ep600_seed201",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "utility_coefficient": 800
+  },
+  "episodes": 600,
+  "seed": 201
+ },
+ {
+  "tag": "cap600_dmax2_ep300_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "d_max_scale": 2
+  },
+  "episodes": 300,
+  "seed": 42
+ },
+ {
+  "tag": "cap600_dmax2_ep350_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "d_max_scale": 2.0
+  },
+  "episodes": 350,
+  "seed": 42
+ },
+ {
+  "tag": "cap600_dmax2_ep400_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "d_max_scale": 2.0
+  },
+  "episodes": 400,
+  "seed": 42
+ },
+ {
+  "tag": "cap600_dmax2_ep450_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "d_max_scale": 2.0
+  },
+  "episodes": 450,
+  "seed": 42
+ },
+ {
+  "tag": "cap600_dmax2_ep600_seed42",
+  "changes": {
+   "fixed_capacity_total": 600,
+   "d_max_scale": 2.0
+  },
+  "episodes": 600,
+  "seed": 42
+ }
+]
