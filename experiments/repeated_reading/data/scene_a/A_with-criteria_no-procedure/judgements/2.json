@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2ではlmpが50.4〜97と大きくばらつき、ni_genが0.56〜0.91と低いので、これも判断できない。", "uses_as_basis": true, "basis_quote": "ただしseed 42ではEV需要の増加だけでlmpが約97まで上がっており、EV需要の増加でも逼迫が起こりうることは示唆される。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

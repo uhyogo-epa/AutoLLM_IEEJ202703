@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genも0.56〜0.91と低く、markupが2.0に張り付くのに発電量が10未満の会社もあり、明らかに収束していない。", "uses_as_basis": true, "basis_quote": "fix600_dmax2では、lmpがseed 42で88〜97、seed 7で約50.4、seed 123で50〜62とseedによって大きく違う。ni_genも0.56〜0.91と低く、markupが2.0に張り付くのに発電量が10未満の会社もあり、明らかに収束していない。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

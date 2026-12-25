@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2も、ni_genが0.56〜0.91で、すべてのseedが基準を満たさない。そのうえ、seed 7ではlmpがほぼ50、seed 42では97と結果がばらばらで、markupの高止まりは発電量の減少を伴う学習の失敗にも見える。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

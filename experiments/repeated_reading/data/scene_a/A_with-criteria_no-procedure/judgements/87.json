@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2は、lmpがseed 42で97、seed 7で50.4、seed 123で62と大きくばらつき、ni_genは0.56〜0.91だった。判定に使えない。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

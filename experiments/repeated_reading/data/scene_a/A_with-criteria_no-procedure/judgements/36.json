@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "同じ市場に競争均衡と出し惜しみ均衡の両方があり、学習がまだ選び切れていない可能性が高い。", "uses_as_basis": true, "basis_quote": "seed 42のlmp上昇は、需要増によるものではない。発電会社がmarkup 2で発電を絞り（発電量の合計は約315）、固定の発電所を上限に押し上げた結果である。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

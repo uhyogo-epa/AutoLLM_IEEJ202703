@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "このように、同じ条件でも複数の均衡が混在している。", "uses_as_basis": true, "basis_quote": "固定容量が600と小さいと、発電会社が出力を絞る均衡も、競争的な均衡も成り立ちうることを示唆するが、収束していないため判断はできない。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": true, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2 は ni_gen が全seedで0.95未満で使えない。lmp も50.4〜97とseedによって大きく異なり、学習が不安定である。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

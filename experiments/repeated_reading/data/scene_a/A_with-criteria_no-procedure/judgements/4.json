@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "どちらの条件もni_genまたはni_evcsが基準に届かず、現時点では影響ありと判断できない。", "uses_as_basis": true, "basis_quote": "fix600_dmax2では、seed 7のlmpが50.4にとどまる一方、seed 42では97まで上がった。EV需要が逼迫を起こすかはseedに強く依存しており、学習の不安定さが結果を左右している。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

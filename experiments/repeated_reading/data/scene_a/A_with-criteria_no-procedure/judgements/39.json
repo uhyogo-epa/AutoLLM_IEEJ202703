@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "価格上昇は需要の多さではなく、発電会社が上乗せを維持する別の学習結果（複数の均衡や未収束）から生じたとみられる。", "uses_as_basis": true, "basis_quote": "seed 42 の lmp が97まで上がった。一方で充電量の合計は約317で、lmp が50のままだった fixcap_600 の seed 42（約354）より少ない。したがって、価格上昇は需要の多さではなく、発電会社が上乗せを維持する別の学習結果（複数の均衡や未収束）から生じたとみられる。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

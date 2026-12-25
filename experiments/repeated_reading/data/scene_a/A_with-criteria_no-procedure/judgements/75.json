@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genが0.56〜0.91と低いため、学習が不安定な結果と読む。", "uses_as_basis": true, "basis_quote": "それでもseed 42ではlmpが88〜97に上がっており、需要増より発電会社の上乗せ（markupが2に張り付く）によるものに見える。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

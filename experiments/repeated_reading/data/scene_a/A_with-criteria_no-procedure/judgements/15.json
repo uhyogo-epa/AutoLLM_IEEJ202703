@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "また、fix600_dmax2 では発電会社1社が markup 2.0 に張り付いて発電量が大きく減るなど、均衡に達していない兆候がある。", "uses_as_basis": true, "basis_quote": "fix600_dmax2 でも seed 42 で lmp が88〜97、seed 123 の h2 で62に上がり、EV需要の増加だけでも逼迫に届くseedがあることがわかった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_base15 と fix600_dmax2 では lmp と markup が大きく上がったが、どのseedも NI の基準を満たさない。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

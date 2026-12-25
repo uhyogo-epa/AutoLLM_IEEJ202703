@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2は、3つのseedすべてでni_genが0.95未満（0.56〜0.91）なので使えない。", "uses_as_basis": true, "basis_quote": "seed 42でlmpが88〜97まで上がったのは、発電会社がmarkup約2で発電を72〜115に絞り、固定の発電所を上限に追い込んだためである。これは需要増ではなく、売り惜しみの経路を学習で見つけたかどうか（学習経路への依存）によると読む。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

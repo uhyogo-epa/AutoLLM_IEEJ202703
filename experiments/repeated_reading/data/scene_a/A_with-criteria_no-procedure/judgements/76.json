@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "固定容量が600の市場には、競争的な均衡（lmp 50）と、供給を絞る均衡（lmp 60〜97）の2つがあり得て、どちらに落ち着くかがseedと学習の経過で決まるらしい", "uses_as_basis": true, "basis_quote": "需要が増えて供給が逼迫したのではなく、発電会社が上乗せ率を2にして供給を絞ったことで、固定の発電所が上限に達したためである。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": true, "label": "OK"}

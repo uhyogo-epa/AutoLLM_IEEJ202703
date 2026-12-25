@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genが0.56〜0.91と低いため、これは市場支配力の安定した均衡ではなく、学習が収束していない結果である可能性が高い。", "uses_as_basis": true, "basis_quote": "それでも、seed 42ではlmpが88〜97に上がり、seed 123のh2では62に上がった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

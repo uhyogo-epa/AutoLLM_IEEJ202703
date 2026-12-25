@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2 も、ni_genが0.56〜0.91で収束していない。", "uses_as_basis": true, "basis_quote": "EV需要の増加が逼迫を生んだとは読みにくく、学習の不安定さの影響が大きいと考えられる。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "これら2条件はいずれも ni_gen・ni_evcs が基準を下回るので、評価基準上は「判断できない」。", "uses_as_basis": true, "basis_quote": "また、fix600_dmax2 では、充電所が上限価格に近い値をつけたため、EVの充電量は200〜340にとどまった。EV需要は価格に強く反応して引っ込むため、需要増がそのまま逼迫につながるとは限らないと考えられる。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

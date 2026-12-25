@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen は0.56〜0.91で、全seedが収束条件を満たさない。発電会社の1社が markup 2.0に張り付いて発電量を大きく減らすなど、学習の失敗が見られる。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "ni_genは0.56〜0.91と低いので、学習経路によって複数の均衡のどれに落ちるかが変わった結果と読むのが妥当である。", "uses_as_basis": true, "basis_quote": "これは、発電会社3社が発電量を絞り、残余需要に対して価格を決める側に回ったためである。需要量の増加では説明できない。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": true, "label": "OK"}

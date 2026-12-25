@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし ni_gen は0.56〜0.91と低く、学習の失敗による見かけの効果の可能性が高い。", "uses_as_basis": true, "basis_quote": "これは、総需要が増えたためではなく、発電会社が供給を絞って固定の発電所を上限に達させた結果である。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

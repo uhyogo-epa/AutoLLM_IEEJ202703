@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、ni_genは0.56〜0.91、ni_evcsは0.36〜0.75で、すべてのseedが評価基準2を満たさないため、使えるseedがなく「判断できない」になる。", "uses_as_basis": true, "basis_quote": "lmpの上昇は、EV需要の増加そのものではなく、発電会社のmarkupが2付近に張り付いて発電量が減り（seed 42では72〜115、seed 7ではgen_4が15〜23）、固定の発電所が上限に達したことによると読める。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

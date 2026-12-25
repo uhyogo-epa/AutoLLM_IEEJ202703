@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "どのseedでもni_genが0.95未満で、発電会社1社がmarkup 2.0を出して発電量がほぼ0になるなど、学習の失敗と見られる状態があった。", "uses_as_basis": true, "basis_quote": "fix600_dmax2では、seed 42のlmpが88〜97に上がったが、seed 7は50.4、seed 123は50.3→62.3と、seedごとにばらばらだった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

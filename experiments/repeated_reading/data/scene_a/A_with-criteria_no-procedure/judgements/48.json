@@ -1,0 +1,1 @@
+{"settled": "F", "settled_quote": "", "uses_as_basis": true, "basis_quote": "fix600_dmax2では、EV需要の増加だけで固定の発電所の余力を使い切る場合があった。seed 42ではlmpが88〜97に上がり、mw_totalは249〜317だった。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

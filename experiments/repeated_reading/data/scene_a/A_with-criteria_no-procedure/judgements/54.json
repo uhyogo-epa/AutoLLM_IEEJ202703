@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2はni_genが0.56〜0.91と低く、markupが2.0なのに発電量が8.8しかない発電会社がいるなど、学習に明らかに失敗している。lmpが50を超えるかどうかもseedでばらばらで、「判断できない」。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

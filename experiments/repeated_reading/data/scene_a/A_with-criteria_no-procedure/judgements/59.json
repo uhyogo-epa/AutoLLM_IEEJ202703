@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genは0.56〜0.91、ni_evcsは0.36〜0.75で、基準を満たさない。", "uses_as_basis": true, "basis_quote": "fix600_dmax2では、seed 42のlmpが88〜97に上がった一方、seed 7は約50、seed 123は50〜62で、向きも大きさもseedによって違った。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "OK"}
