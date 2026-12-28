@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "固定容量600では、発電会社3社が合わせて供給を絞れば価格を上げられる構造で、fixcap_600の競争的な均衡とは別の均衡と読める。", "uses_as_basis": true, "basis_quote": "発電会社が上乗せで供給を絞り、入札50の固定の発電所を全量使わせたうえで、残り約300を高値で供給する状態になっていた。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

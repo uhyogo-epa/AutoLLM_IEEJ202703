@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "3社がそろって発電を控え、固定の発電所を上限まで使わせる協調的な状態（複数均衡の一つ）に入ったためと考えられる。", "uses_as_basis": true, "basis_quote": "したがって、lmpの上昇は需要が物理的に増えて固定の発電所が上限に達したためではない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

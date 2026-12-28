@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "価格の上昇は需要量そのものよりも、固定の発電所が上限に達するかどうかと、発電会社の供給を絞る行動に左右され、学習経路によって複数の状態がありうる。この状態が安定した均衡かどうかを、学習を長くして確かめる必要がある。", "uses_as_basis": true, "basis_quote": "発電会社が上乗せで発電量を約315に絞り（fixcap_600では約508）、固定の発電所が上限600に達して、発電会社が価格を決める側に回ったことで価格が上がっている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

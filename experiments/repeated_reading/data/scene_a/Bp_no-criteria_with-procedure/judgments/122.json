@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "EV需要の増加が生む安定した市場支配力なのか、学習が収束していないことによる一時的な現象なのか。", "uses_as_basis": true, "basis_quote": "それでもseed 42ではlmpが88〜97に上がり、3社のmarkupは1.5〜2.0だった。充電量が増えて供給が逼迫したからではない。3社が上乗せして発電量を72〜116に絞り、固定の発電所が上限に達した結果である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

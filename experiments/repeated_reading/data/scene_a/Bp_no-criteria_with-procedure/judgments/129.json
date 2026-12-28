@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "fixcap_600 では同じ構造でも競争的な均衡（markup約0）に落ち着いており、どちらの均衡になるかは学習の経路で決まるように見える。", "uses_as_basis": true, "basis_quote": "固定の発電所の容量が600だと、残りの需要（約300）を3社が必ず供給しなければならない。このため、3社がそろって上乗せすると、価格を引き上げられる構造になっている", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

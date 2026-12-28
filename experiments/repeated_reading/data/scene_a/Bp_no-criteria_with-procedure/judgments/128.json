@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "このため、上乗せ率の上昇はEV需要量の直接の結果ではなく、学習の経路によってどちらの均衡が選ばれるか（複数の均衡からの選択）によるものと考えられる。", "uses_as_basis": true, "basis_quote": "つまり、総需要が多くなくても、発電会社が供給を絞ると高い価格が成り立つ。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

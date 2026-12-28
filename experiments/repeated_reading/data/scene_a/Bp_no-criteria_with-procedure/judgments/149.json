@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、この結論は fix600_dmax2 の上昇が学習の未収束によるものだという前提に立っている。", "uses_as_basis": true, "basis_quote": "したがって、fix600_dmax2 で lmp が上がったのは、需要が増えて固定の発電所の余力を使い切ったからではない。発電会社の一部が高い markup にとどまり、意図せず供給を絞ったためと読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

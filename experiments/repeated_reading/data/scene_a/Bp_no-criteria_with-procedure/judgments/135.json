@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "この市場には競争的な均衡と高い上乗せ率の均衡の2つがあり、学習の経路でどちらに行くかが決まると考えられる。", "uses_as_basis": true, "basis_quote": "これは需要量が増えたからではなく、発電会社が発電量を各87〜115に絞り、固定の発電所を上限の600に張り付かせ、自分たちが価格を決める状態に移ったためである（ni_genは0.91）。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "EV需要の増加に対する安定した均衡なのか。それとも、300エピソードでは学習が収束していないことによるものなのか。", "uses_as_basis": true, "basis_quote": "価格が上がったのは、需要が増えたからではなく、上乗せによって供給が減ったからだと読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "これは発電会社の学習の行き先の違い、つまり均衡の選択の問題とみられる。", "uses_as_basis": true, "basis_quote": "つまり価格の上昇は、需要が物理的に増えたからではない。発電会社が上乗せをして入札額を50より高くし、固定の発電所を先に上限まで使わせて、自分たちが価格を決める状態に移ったことによる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

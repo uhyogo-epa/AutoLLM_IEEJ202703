@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "fix600_dmax2で見られたlmpの上昇とmarkupの上昇は、EV需要が増えたことによる均衡の変化か、それとも学習が収束していないことによる一時的な状態か。", "uses_as_basis": true, "basis_quote": "それでもseed 42で価格が大きく上がったのは、需要量の違いではなく、発電会社が供給を絞る状態に学習が入ったためと考えられる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

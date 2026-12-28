@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "結論を出す前に、学習の収束を確かめる必要がある。", "uses_as_basis": true, "basis_quote": "したがって、seed 42でlmpが上がったのは、総需要が増えて固定の発電所が上限に達したからではない。発電会社が上乗せし、自分の発電量を固定の発電所で置き換えさせた結果である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

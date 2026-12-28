@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "どの均衡に落ち着くかはseedによって分かれた（42：高、7：50付近で一部の会社だけ高markup・発電ほぼ0、123：途中から上昇）。", "uses_as_basis": true, "basis_quote": "電力価格の上昇は、需要の量ではなく、発電会社がmarkupで供給を絞ったことに対応している。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "発電会社が上乗せをして固定の発電所を上限まで使わせ、自分たちが限界電源になる状態に移ったと読める。", "uses_as_basis": true, "basis_quote": "seed 42 では、需要が増えたことで価格が上がったのではない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "比較的安定した高上乗せの均衡と読める。", "uses_as_basis": true, "basis_quote": "(3) 固定容量600とEV需要2倍では、seedによって競争的な均衡、高上乗せの均衡、学習失敗に分かれる。EV需要の増加は需要量を大きく増やさず、充電所の価格の上限張り付きで抑えられる。それでも上乗せの定着を引き起こしうる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}
