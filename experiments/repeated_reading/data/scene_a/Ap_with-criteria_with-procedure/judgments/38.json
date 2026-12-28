@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "すべてのseedが評価基準2を満たさなかった。このため「判断できない」とする。", "uses_as_basis": true, "basis_quote": "EVの充電量は199〜337で、充電所が上限価格に近い価格をつけて需要が抑えられている。このため、EV需要を2倍にしても、増えた需要の多くは実現しなかった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

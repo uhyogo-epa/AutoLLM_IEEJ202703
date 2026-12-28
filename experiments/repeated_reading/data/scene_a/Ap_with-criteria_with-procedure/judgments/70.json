@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "市場支配力を合理的に行使した結果ではなく、学習が落ち着いていない状態と読む。", "uses_as_basis": true, "basis_quote": "EV需要を2倍にしても、充電所が上乗せを上限まで上げると、需要は電力網の手前で抑えられる。dmax_2のseed 42でも同じことが起きていた。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

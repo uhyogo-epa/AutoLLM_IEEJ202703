@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genは0.56〜0.91で、3つのseedすべてが0.95を下回った。ni_evcsも0.36〜0.75で0.80に届かない。そのため、評価基準では使えるseedがなく、判断できない。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

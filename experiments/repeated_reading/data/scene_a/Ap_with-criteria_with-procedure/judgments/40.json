@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen が低いので、この絞り込みは安定した均衡ではなく、学習の途中の状態である可能性が高い。", "uses_as_basis": true, "basis_quote": "これらのseedでは markup が1.3〜2.0の発電会社がいて発電量が72〜115に下がっており、価格の上昇は需要の増加ではなく、発電会社の供給の絞り込みによるものである。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

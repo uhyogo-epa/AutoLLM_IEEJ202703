@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genは0.56〜0.91と全seedで基準に届かず、評価基準上は「判断できない」", "uses_as_basis": true, "basis_quote": "d_max_scaleを上げても、充電所が上乗せを最大にして需要を絞る経路があるため、EV需要の増加は実際の充電量の増加に必ずしもつながらない。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

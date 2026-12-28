@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen は3つのseedすべてで0.95未満（0.56〜0.91）、ni_evcs も0.36〜0.75で、基準2を満たさない。このため、EV需要2倍の効果は「判断できない」。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

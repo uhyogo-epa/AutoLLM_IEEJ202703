@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "この状態は ni_gen が低いので、均衡ではなく学習途中の状態である可能性が高い。", "uses_as_basis": true, "basis_quote": "seed 42 で lmp が97まで上がったのは、需要が増えたからではない。発電会社の発電量が約315（3社とも175を大きく下回る）に下がり、固定の発電所が上限に達して、発電会社の入札（上乗せ率約2倍）が価格を決めたためである。つまり、上乗せによる供給の絞り込みが原因と読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

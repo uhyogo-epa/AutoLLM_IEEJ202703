@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genも0.56〜0.91と低い。そのため「判断できない」。", "uses_as_basis": true, "basis_quote": "fix600_dmax2は、lmpの上昇がseed 42でh2に97、seed 123でh2に62、seed 7でほぼ50（差は1未満）とばらつき、ni_genも0.56〜0.91と低い。そのため「判断できない」。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": true, "label": "OK"}

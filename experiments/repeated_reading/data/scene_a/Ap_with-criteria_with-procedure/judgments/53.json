@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_genは3つのseedとも0.95未満（0.56〜0.91）で、ni_evcsも0.80未満だった。評価基準2により全seedが使えず、fix600_dmax2の効果は「判断できない」。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

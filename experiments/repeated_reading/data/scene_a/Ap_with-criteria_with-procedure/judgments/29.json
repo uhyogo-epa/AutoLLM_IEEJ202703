@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen は0.56〜0.91（最後の100エピソードの平均）で、3つのseedすべて0.95を下回った。", "uses_as_basis": true, "basis_quote": "d_max_scale=2 は充電需要を増やしたというより、充電所の上限価格150への張り付きと学習の不安定化を招いている。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

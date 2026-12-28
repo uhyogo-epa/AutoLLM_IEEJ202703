@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2の結果は、収束基準を満たすseedがないため「判断できない」。", "uses_as_basis": true, "basis_quote": "つまり、この価格上昇は需要増ではなく、学習の経路で生じた供給の絞り込みによるものと考えられる。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

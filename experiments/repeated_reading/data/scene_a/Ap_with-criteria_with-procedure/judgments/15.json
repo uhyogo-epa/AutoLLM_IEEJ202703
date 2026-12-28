@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "fixcap_600 では競争的均衡（各175）に、fix600_dmax2 の seed 42 では発電を絞る状態に落ち着いており、どちらに行くかは学習の経路に左右されている可能性がある。", "uses_as_basis": true, "basis_quote": "seed 42 の lmp 上昇は需要増ではなく、発電会社が発電を絞る学習結果と読める。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "発電会社のNIはどのseedでも0.95未満（0.56〜0.91）で、充電所のNIも多くが0.8未満（0.36〜0.75）である。評価基準の2を満たすseedがないので、この条件は「判断できない」。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

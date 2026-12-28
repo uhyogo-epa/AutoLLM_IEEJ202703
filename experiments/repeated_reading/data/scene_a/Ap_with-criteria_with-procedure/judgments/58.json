@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "どのseedもNIの基準を満たさないので、「EV需要の増加で価格と上乗せが上がる」という結論は、現時点では「判断できない」。", "uses_as_basis": true, "basis_quote": "fix600_dmax2では、EV需要の増加だけで固定の発電所の余力を使い切り、lmpが上がったseedがあった。seed 42のh2では97、seed 123のh2では62だった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

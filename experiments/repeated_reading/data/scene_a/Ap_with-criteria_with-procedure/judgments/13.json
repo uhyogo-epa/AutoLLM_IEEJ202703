@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "したがって、評価基準2により、この条件からは「判断できない」。", "uses_as_basis": true, "basis_quote": "seed 42ではlmpが88〜97、markupが1.5〜2.0と大きく上がった。seed 7ではlmpが約50.3〜51.2で、seed 123ではh1が50.3、h2が62.3だった。このように向きも大きさもseedでそろわなかった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

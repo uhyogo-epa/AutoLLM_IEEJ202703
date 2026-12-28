@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2では、学習がどのseedでも落ち着かなかった。", "uses_as_basis": true, "basis_quote": "この結果から、EVの充電量は価格に敏感に反応して上限で頭打ちになり、需要を押し上げる力は弱いと考えられる。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "3つのseedすべてで最後の100エピソードのni_genが0.95未満（0.56〜0.91）であり、seed 42はni_evcsも0.36と低く、判定基準2を満たすseedがない。したがって、この条件の効果は「判断できない」。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}
