@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ni_gen（0.56〜0.91）と ni_evcs（0.36〜0.69）はどのseedも基準を満たさない。したがって「判断できない」。", "uses_as_basis": true, "basis_quote": "seed 42でlmpが上がったのは需要増ではなく、発電会社が上乗せ率2.0で供給を絞り、固定の発電所を上限に押し上げたためである。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

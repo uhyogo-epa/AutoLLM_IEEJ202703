@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "seed 42 では、充電量が増えていないのに lmp が97に上がり、markup は1.6〜2.0だった。これは需要逼迫ではなく、学習が不安定なまま上乗せが高止まりした結果と読むのが妥当である。", "uses_as_basis": true, "basis_quote": "これは需要逼迫ではなく、学習が不安定なまま上乗せが高止まりした結果と読むのが妥当である。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

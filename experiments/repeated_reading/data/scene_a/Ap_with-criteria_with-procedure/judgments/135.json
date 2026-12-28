@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2では、3つのseedすべてで評価基準2を満たさなかった。ni_genはh1/h2で、seed 42が0.86/0.91", "uses_as_basis": true, "basis_quote": "lmpはseed 42で88〜97まで上がったが、seed 7では50.4、seed 123では50〜62にとどまり、向きはそろっても大きさがばらばらだった。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

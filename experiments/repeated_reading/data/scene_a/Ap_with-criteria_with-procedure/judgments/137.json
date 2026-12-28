@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、3つのseedとも ni_gen が0.95未満（0.91・0.56・0.63）、ni_evcs も0.80未満で、学習は落ち着いていない。", "uses_as_basis": true, "basis_quote": "これは需要増によるものではなく、供給を絞る学習の結果と読める。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

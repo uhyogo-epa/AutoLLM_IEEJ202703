@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "したがって、基準に照らすと3つのseedがいずれも使えず、「判断できない」となる。", "uses_as_basis": true, "basis_quote": "fix600_dmax2 では、EV需要の増加だけでも、seedによっては固定の発電所の余力を使い切り、lmpが上がった。seed 42 では h1 が88、h2 が97、", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

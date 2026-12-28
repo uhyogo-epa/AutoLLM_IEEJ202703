@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "評価基準2を満たす seed は一つもないので、EV需要増が逼迫市場で lmp と markup を上げるかは「判断できない」。", "uses_as_basis": true, "basis_quote": "fix600_dmax2 では、EV需要を2倍にすると seed ごとに結果が大きく分かれた。seed 42 では lmp が88〜97に上がり、markup は1.5〜2.0だった（ni_gen 0.86〜0.91）。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

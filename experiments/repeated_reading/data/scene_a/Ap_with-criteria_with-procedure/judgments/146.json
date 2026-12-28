@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2 の結果は、3つのseedすべてで ni_gen が0.95を下回った（seed 42は0.86〜0.91、seed 7は0.56〜0.57、seed 123は0.63〜0.67）。このため評価基準2により使えず、EV需要2倍で逼迫が生じるかは「判断できない」。", "uses_as_basis": false, "basis_quote": "", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

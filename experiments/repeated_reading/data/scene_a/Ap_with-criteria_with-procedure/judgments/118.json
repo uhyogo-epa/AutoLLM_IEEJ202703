@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "学習の経路次第で、競争均衡（fixcap_600）と高い上乗せの均衡（fix600_dmax2 の seed 42）のどちらにも落ちうる、と読むのが妥当である。", "uses_as_basis": true, "basis_quote": "それでも lmp は約90になった。したがって、価格の上昇は『需要が固定容量を超えたから』ではない。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": true, "label": "OK"}

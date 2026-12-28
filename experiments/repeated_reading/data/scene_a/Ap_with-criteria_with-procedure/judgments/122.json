@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "これは市場支配力が安定して行使された状態ではなく、学習が収束していない結果と読む。", "uses_as_basis": true, "basis_quote": "そのため、ni_genは0.56〜0.91、ni_evcsは0.36〜0.75と低い。これは市場支配力が安定して行使された状態ではなく、学習が収束していない結果と読む。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

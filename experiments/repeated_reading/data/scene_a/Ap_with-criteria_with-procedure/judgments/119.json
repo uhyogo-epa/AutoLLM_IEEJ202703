@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "このことから、lmpの上昇は需要の量よりも、発電会社がどの均衡に収束するかに左右されていると考えられる。", "uses_as_basis": true, "basis_quote": "seed 42は、fixcap_600のseed 42とほぼ同じ需要（約317と約354）で、lmpが97と50に分かれた。このことから、lmpの上昇は需要の量よりも、発電会社がどの均衡に収束するかに左右されていると考えられる。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": true, "label": "OK"}
