@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "学習を延ばしても残る安定した状態か。それとも、ni_genが低い（0.56〜0.91）ことが示すように、学習途中の一時的な状態か。", "uses_as_basis": true, "basis_quote": "つまり、seed 42でlmpが上がったのは総需要の増加によるものではない。発電会社が供給を絞り、固定の発電所の容量600を使い切らせたことによる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

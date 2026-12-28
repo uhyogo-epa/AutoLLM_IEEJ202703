@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "seed 42では、充電量が増えていないのに、高い上乗せと高い価格が続く状態に落ち着いた。", "uses_as_basis": true, "basis_quote": "このため、価格の上昇は充電量の増加によるものではない。発電会社が上乗せして発電を減らし、固定の発電所を上限まで使わせることで、自分たちが価格を決める側に回る状態に移ったためと考えられる。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "固定の発電所の容量を減らすと高価格の状態が起こりうるが、それが実際に起こるかは学習の経路に左右される。", "uses_as_basis": true, "basis_quote": "つまり、価格が上がったのは需要が増えたからではなく、発電会社が供給を絞り、固定の発電所を上限に押し上げたためである。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42ではlmpが88〜97、markupが1.5〜2.0、ni_genが0.86〜0.91で、発電会社が発電量を約315に絞り、固定の発電所を上限に追い込む出し惜しみの均衡に近かった。", "uses_as_basis": true, "basis_quote": "このため、EV需要の増加の効果は、電力需要の量よりも、発電会社の出し惜しみ均衡への入りやすさ（とseedへの依存）として表れていると考える。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

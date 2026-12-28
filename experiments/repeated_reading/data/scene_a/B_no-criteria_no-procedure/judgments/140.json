@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "seed 42は、h2でlmpが97、markupが1.6〜2.0、ni_genが0.91で、比較的収束した高価格の均衡に入った。", "uses_as_basis": true, "basis_quote": "固定の発電所の余力が小さい市場で、発電会社が供給を絞ることで価格が上がる均衡に移ったためである。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

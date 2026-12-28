@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "fix600_dmax2 と同じように一部のseedで高い上乗せの均衡（lmp約60〜95、markup 1〜2）が生じるか", "uses_as_basis": true, "basis_quote": "総需要（約900）が固定容量（600）を上回ると、発電会社がそろって上乗せすれば、固定の発電所を上限まで使わせたうえで、自分たちが価格を決められる。つまり、競争的な均衡と高い上乗せの均衡の両方が成り立ち、学習がどちらに行き着くかで結果が決まる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

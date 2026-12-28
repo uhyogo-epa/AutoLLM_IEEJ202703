@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "発電会社が供給を絞って高値になる状態に落ち着いたためと考えられる。", "uses_as_basis": true, "basis_quote": "したがって、seed 42の価格上昇は、需要量が増えて固定の発電所の余力がなくなったためではない。発電会社が供給を絞って高値になる状態に落ち着いたためと考えられる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

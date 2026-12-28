@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "固定容量600の市場には、競争的な均衡（lmp=50）と、供給を絞って価格を上げる均衡（lmp>50）の2つがありうる。", "uses_as_basis": true, "basis_quote": "つまり、価格の上昇は実際の需要が増えたためではない。発電会社が供給を絞り、固定の発電所を上限に達させ、自分たちが価格を決める状態に移ったことで起きている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

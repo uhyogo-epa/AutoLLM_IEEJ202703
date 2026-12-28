@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "fixcap_600 では同程度の需要でも競争的な状態に収束していたので、同じ市場に複数の均衡があり、学習の経路によってどちらに落ち着くかが決まっている可能性が高い。", "uses_as_basis": true, "basis_quote": "したがって、lmp の上昇は物理的な供給不足ではなく、発電会社が出し惜しみすることで固定の発電所を上限まで使わせた結果である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

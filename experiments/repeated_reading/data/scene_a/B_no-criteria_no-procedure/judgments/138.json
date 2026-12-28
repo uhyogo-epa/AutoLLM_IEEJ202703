@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "ただし、ni_genが低いため、学習が収束していないための見かけの効果である可能性を否定できない。", "uses_as_basis": true, "basis_quote": "つまり、EVの充電量が増えていないのにlmpが上がっている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

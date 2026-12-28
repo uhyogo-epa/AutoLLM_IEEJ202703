@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "fix600_dmax2 の上昇は、学習途中の高い上乗せ状態である可能性が高い。", "uses_as_basis": true, "basis_quote": "d_max_scale=2 は実際の充電量を増やしておらず、lmp の上昇は需要の量では説明できない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

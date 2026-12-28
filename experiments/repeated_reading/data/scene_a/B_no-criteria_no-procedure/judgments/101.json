@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "価格の決まり方が複数の均衡に分かれ、どれに落ち着くかが学習の経路に左右されている可能性がある。", "uses_as_basis": true, "basis_quote": "固定容量が600と小さい市場では、EV需要を2倍にすると一部のseedで lmp が+12〜47、markup が+1〜2上がるが、再現性は低い。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

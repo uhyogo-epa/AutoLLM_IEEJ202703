@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "このため、d_max_scale=2 がEV需要の変動や学習のノイズを通じて、高価格の均衡を選びやすくしている可能性がある。", "uses_as_basis": true, "basis_quote": "したがって、ここで見られた価格と上乗せの上昇は、物理的な需要増による逼迫ではない。発電量の絞り込みによって固定の発電所が上限に達した結果である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

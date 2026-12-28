@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "seed 42 の高価格均衡（lmp約97、markup 1.6〜2.0）が維持されるか、seed 7・123 の ni_gen が1に近づくかを確かめる。", "uses_as_basis": true, "basis_quote": "発電会社が上乗せして発電を絞ったことで固定の発電所が上限に達し、発電会社が価格を決める状態に移っている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

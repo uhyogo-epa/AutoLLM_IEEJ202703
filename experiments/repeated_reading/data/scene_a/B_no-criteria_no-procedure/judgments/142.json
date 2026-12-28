@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "fixcap_600 では3つの seed とも競争的な均衡だったが、d_max_scale=2 を加えると、上乗せ側に入る seed が出た。", "uses_as_basis": true, "basis_quote": "このため、価格上昇は需要増によるものではなく、均衡の選び方の変化によるものに見える。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

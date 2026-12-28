@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42 で lmp が88〜97、markup が1.5〜2.0、ni_gen が0.86〜0.91になり、比較的安定した高価格状態だった。", "uses_as_basis": true, "basis_quote": "発電会社が高い上乗せをする均衡に移ったかどうかという、均衡の選択（学習の経路）で起きたと考えられる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

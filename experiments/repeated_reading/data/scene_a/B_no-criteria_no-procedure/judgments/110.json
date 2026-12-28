@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "もう一つは、固定容量600の市場ではもともと残余需要があり、上乗せの余地があるが、選ばれる均衡が seed に依存する可能性である。", "uses_as_basis": true, "basis_quote": "つまり、EVの需要量が増えていなくても価格が上がっており、需要量そのものではなく、発電会社が供給を絞る学習結果によって価格が決まっている。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "OK"}
