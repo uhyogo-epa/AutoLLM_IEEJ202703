@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "d_max_scale=2 は発電会社の学習を高い上乗せの方向へ不安定にし、固定容量が小さい市場ではそれが価格上昇として定着しうる。", "uses_as_basis": true, "basis_quote": "fixcap_600 の seed 42 は充電量354で lmp 50だったので、需要量では価格の上昇を説明できない。原因は発電会社が供給を絞ったことにある。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "したがって、需要の大きさだけで均衡が決まるのではなく、複数の均衡があり、学習の経路で選ばれていると考えられる。", "uses_as_basis": true, "basis_quote": "つまり、総需要は同じなのに、fixcap_600では競争的な均衡、fix600_dmax2では一部のseedで上乗せの高い状態になった。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

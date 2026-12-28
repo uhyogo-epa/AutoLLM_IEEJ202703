@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "fixcap_600では競争的な状態に収束したが、fix600_dmax2のseed 42では高上乗せの状態に収束した。", "uses_as_basis": true, "basis_quote": "つまり価格の上昇は、需要量が増えたからではなく、発電会社が上乗せしたことで生じている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

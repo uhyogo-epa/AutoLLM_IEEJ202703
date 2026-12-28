@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "発電会社が供給を絞り、価格を上げる状態がほぼ均衡として成り立っている。", "uses_as_basis": true, "basis_quote": "つまり、lmp は需要量では決まっていない。発電会社が上乗せを強めると固定の発電所が600まで使い切られ、残りの需要に対して発電会社が価格を決める状態に移るかどうかで決まっている。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

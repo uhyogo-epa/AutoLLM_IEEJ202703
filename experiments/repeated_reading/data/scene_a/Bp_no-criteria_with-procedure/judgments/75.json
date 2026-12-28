@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "同じ市場でも、競争的な均衡（lmp 50）と出し惜しみの均衡（lmp 70〜97）のどちらに落ち着くかは、学習の経路で変わる（複数均衡の可能性）。", "uses_as_basis": true, "basis_quote": "つまり、需要が増えたから価格が上がったのではない。発電会社3社がそろって出し惜しみし（発電量の合計は約315、fixcap_600では約508）、固定の発電所を上限に追い込んで価格をつり上げた。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": true, "label": "OK"}

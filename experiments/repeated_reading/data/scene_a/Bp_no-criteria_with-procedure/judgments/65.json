@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "そのため、高い上乗せで価格を決める均衡は、もともと取りえたと考えられる。fixcap_600ではこの均衡が選ばれず、d_max_scale=2では選ばれたことになる。", "uses_as_basis": true, "basis_quote": "EVの充電量は増えておらず、価格上昇は需要増では説明できない。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

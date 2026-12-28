@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_genも0.91で、比較的安定した高価格の状態だった。", "uses_as_basis": true, "basis_quote": "seed 42のmw_total（249〜317）がfixcap_600のseed 42（354）より少ないにもかかわらず、lmpが大きく上がった点である。lmpの上昇はEV需要の量の増加によるものではなく、発電会社が全社で上乗せする状態に学習が行き着いたかどうかで決まっている可能性が高い。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

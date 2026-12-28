@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "上乗せ率が高い状態か、学習が収束していない状態と読むべきである。", "uses_as_basis": true, "basis_quote": "しかし、EVの充電量はfixcap_600より増えておらず、上昇の原因は需要増ではない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

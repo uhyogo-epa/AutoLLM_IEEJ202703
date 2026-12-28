@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "この状態は、fixcap_600でもつくれたはずの均衡であり、fixcap_600ではたまたま競争的な均衡に収束したと考えられる。", "uses_as_basis": true, "basis_quote": "固定の発電所が600の上限まで先に給電され、残りを発電会社が上乗せした入札で供給して価格を決めていた。これは発電会社による供給の絞り込みである。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

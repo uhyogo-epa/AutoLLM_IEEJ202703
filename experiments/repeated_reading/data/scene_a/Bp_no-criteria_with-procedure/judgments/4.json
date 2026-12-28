@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "固定容量600・d_max_scale=2の市場で見られた電力価格（lmp）と上乗せ率（markup）の上昇は、学習を長くしても残る安定した均衡か。それとも学習途中の一時的な状態か。", "uses_as_basis": true, "basis_quote": "価格が上がったのは需要の増加より発電会社の出力の絞り込みによるものと読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

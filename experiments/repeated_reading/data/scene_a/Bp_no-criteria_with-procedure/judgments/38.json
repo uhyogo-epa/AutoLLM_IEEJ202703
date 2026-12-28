@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "これと比べると、EV需要による効果は、需要量の増加というより、均衡の選択（seed依存）を通じて表れている。", "uses_as_basis": true, "basis_quote": "したがって、seed 42と123の価格上昇は、総需要の増加では説明できない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

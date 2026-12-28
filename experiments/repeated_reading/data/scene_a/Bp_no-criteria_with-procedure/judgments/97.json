@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "高い上乗せと高い電力価格（seed 42 で lmp 約97、markup 1.6〜2.0）は、学習を延ばしても残る安定した状態か。それとも学習途中の一時的な状態で、長く学習すれば lmp 50・markup 0 の競争的な状態に戻るか。", "uses_as_basis": true, "basis_quote": "fixcap_600 では学習が競争的な状態に落ち着いたが、EV需要2倍では、充電需要の大きな変動と学習の不安定さが重なり、上乗せする状態に移るseedが出た、と読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

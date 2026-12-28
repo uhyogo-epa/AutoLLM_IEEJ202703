@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、d_max_scaleを2にした条件はni_genが低く、収束しているとは言えない。", "uses_as_basis": true, "basis_quote": "seed 42のh2はEVを含む総需要が約917で、fix600_base15（約1000〜1020）より少ない。それでもlmpは97と高かった。価格は需要の量よりも、markupの水準（出し惜しみ）で決まっている可能性がある。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "それとも、d_max_scale=2で学習が不安定になったことによる一時的な結果か。学習を延ばして、markupとlmpが残るか、競争的な状態（lmp≈50、markup≈0）に戻るかを確かめる。", "uses_as_basis": true, "basis_quote": "それでもlmpが上がったのは、需要が増えて逼迫したからではない。発電会社が高い上乗せで発電を絞り（3社計約314）、固定の発電所が上限600に達したためである。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

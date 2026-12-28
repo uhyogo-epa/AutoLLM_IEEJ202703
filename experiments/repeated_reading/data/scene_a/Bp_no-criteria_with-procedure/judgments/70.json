@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "つまり、上乗せと出し惜しみによる高価格の均衡が生じている。これはni_gen 0.91でほぼ安定していた。", "uses_as_basis": true, "basis_quote": "価格上昇は需要量の増加では説明できない。seed 42のh2ではmw_totalが317で、fixcap_600 seed 42の354より少ない。それでもlmpは97に上がった。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

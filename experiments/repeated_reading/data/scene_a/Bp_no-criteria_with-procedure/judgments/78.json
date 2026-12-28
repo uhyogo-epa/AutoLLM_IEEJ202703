@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "価格の上昇は需要の量よりも、発電会社がどの均衡を学習するかで決まる。", "uses_as_basis": true, "basis_quote": "したがって、この価格の上昇は需要が増えたことによるものではない。発電会社が上乗せし、固定の発電所が上限に達した後の残りの需要で価格を決めた結果である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

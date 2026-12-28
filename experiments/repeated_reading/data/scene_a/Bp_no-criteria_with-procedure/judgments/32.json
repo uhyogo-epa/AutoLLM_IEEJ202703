@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "fixcap_600では3つのseedすべてが競争的な状態（lmp 50）に、fix600_dmax2のseed 42は高価格の状態に落ち着いている。", "uses_as_basis": true, "basis_quote": "そうだとすれば、価格の上昇はEV需要の量そのものではなく、どの均衡に落ち着くかの違いで生じている可能性がある。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

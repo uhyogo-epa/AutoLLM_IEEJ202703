@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "こうして、上乗せで発電量を絞る均衡（seed 42、fix600_base15の全seed）と、上乗せ0で各社175を出してlmpが50に張り付く競争的な均衡（fixcap_600）の両方が成り立ちうる。", "uses_as_basis": true, "basis_quote": "seed 42のh2の充電量合計は317で、lmpが50のままだったfixcap_600のseed 42（354）より少ない。それでもlmpは約47高い。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

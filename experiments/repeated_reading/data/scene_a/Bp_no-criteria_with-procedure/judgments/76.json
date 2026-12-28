@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "発電を絞って価格をつり上げた高価格状態で、ni_genは0.91と比較的安定している。", "uses_as_basis": true, "basis_quote": "lmpが最も上がったseed 42では、充電量はむしろ基準より少なかった。したがって、lmpが50を超えたのは需要が供給を上回ったからではない。固定の発電所が上限に達した後、残余需要を受け持つ発電会社が発電を絞った結果である。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

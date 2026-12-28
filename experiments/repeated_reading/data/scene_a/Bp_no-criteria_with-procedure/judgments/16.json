@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_genは0.91で、ほぼ均衡と言える。", "uses_as_basis": true, "basis_quote": "それでもseed 42で価格が上がったのは、需要の量が増えたからではない。総需要（約920）が固定の発電所の容量（600）を超えると、発電会社3社がそろって供給を絞れば価格を上げられる。この高価格の均衡が成り立つ余地が生まれ、学習の経路によってそこに落ち着いたと考えられる。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

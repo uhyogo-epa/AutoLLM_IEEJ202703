@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "固定容量600・d_max_scale=2の市場で見えたlmpとmarkupの上昇は、学習が収束した後も残る安定した結果か。それとも学習途中の一時的な状態か。", "uses_as_basis": true, "basis_quote": "発電会社が上乗せして供給を絞った結果、固定の発電所が上限に達して価格が上がった、と読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

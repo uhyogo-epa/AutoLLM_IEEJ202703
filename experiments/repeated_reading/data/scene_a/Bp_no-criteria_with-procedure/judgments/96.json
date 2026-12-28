@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "EV需要の固有の効果と需要増加一般の効果を比べる前に、この結果が収束した状態でも残るかを確かめる必要がある。", "uses_as_basis": true, "basis_quote": "このため、lmpが上がったseedがあっても、それは需要の増加量によるものではない。学習の動き、つまり協調的な上乗せや行動の固定化によって生じた可能性が高い。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

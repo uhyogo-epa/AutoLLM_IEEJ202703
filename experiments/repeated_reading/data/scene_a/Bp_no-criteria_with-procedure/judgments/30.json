@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "EV需要の増加で見られた上乗せ率の上昇は、学習が収束していない結果である可能性がある。", "uses_as_basis": true, "basis_quote": "したがって、seed 42でlmpが上がった原因はEVの充電量が増えたことではない。発電会社が発電を絞り（発電会社の合計は約315で、fixcap_600の約508より少ない）、固定の発電所が上限に達したことによる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

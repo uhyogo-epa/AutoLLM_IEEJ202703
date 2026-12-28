@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "固定の発電所に余力がある場合でも、総需要が固定容量を超えていれば、供給を絞る均衡は存在しうる。d_max_scaleの変化は、学習がどちらの均衡に向かうかを変えた可能性がある。", "uses_as_basis": true, "basis_quote": "つまり、価格の上昇は需要が増えたことによるものではない。発電会社が供給を絞り、固定の発電所が上限に達した状態に移ったことによる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、それが均衡なのか、学習が収束していないためなのかは未確定である。", "uses_as_basis": true, "basis_quote": "それでも lmp は、seed 42で88→97、seed 123（h2）で62に上がった。原因は需要量の増加ではなく、発電会社の上乗せ（markup 1.3〜2.0）である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

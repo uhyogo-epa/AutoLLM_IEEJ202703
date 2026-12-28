@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "d_max_scale=2では、学習初期の需要の変動が大きいなどの理由で、上乗せの多い状態に移った可能性がある。", "uses_as_basis": true, "basis_quote": "(2) 余力が小さい市場（容量600）では、EV需要の増加は充電量そのものより、発電会社の上乗せを引き出すきっかけとして働き、lmpを50から62〜97に押し上げることがある。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "固定容量を減らした市場でEV需要を2倍にすると、充電量は増えないのに、一部のseedで上乗せした均衡に移り、lmpが約40上がる。", "uses_as_basis": true, "basis_quote": "したがって、この価格上昇は需要の増加では説明できない。説明できるのは、固定の発電所が上限に達したうえで発電会社がそろって上乗せし、残る需要を価格に関係なく引き受けざるを得ない状態に落ち込んだ場合である。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

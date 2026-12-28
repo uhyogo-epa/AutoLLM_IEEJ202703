@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "高価格の状態になった。...高上乗せ状態という別の均衡に移ったこと、あるいは学習のばらつきが原因である可能性がある。固定容量600の市場は、競争的な状態（lmp 50）と高上乗せ状態の両方が成り立ちうる境目にあると考えられる。", "uses_as_basis": true, "basis_quote": "それでも markup が上がったことから、需要量の増加そのものではなく、高上乗せ状態という別の均衡に移ったこと、あるいは学習のばらつきが原因である可能性がある。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

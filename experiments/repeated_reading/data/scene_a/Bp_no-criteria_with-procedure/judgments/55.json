@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "総需要（約900）が固定容量（600）を上回る市場では、発電会社がそろって上乗せすると価格を引き上げられる高価格の状態がありうる。", "uses_as_basis": true, "basis_quote": "上昇が起きるかどうかは、需要の量よりも、学習がその状態に入るかどうかに依存しているように見える。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

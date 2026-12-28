@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "このことから、lmp の上昇は充電量の増加ではなく、学習の行き先（上乗せの高い均衡に入るかどうか）の違いによる可能性が高い。", "uses_as_basis": true, "basis_quote": "それでも seed 42 では lmp が大きく上がった。このことから、lmp の上昇は充電量の増加ではなく、学習の行き先（上乗せの高い均衡に入るかどうか）の違いによる可能性が高い。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

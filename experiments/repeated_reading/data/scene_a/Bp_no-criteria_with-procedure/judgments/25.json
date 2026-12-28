@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "固定容量600の市場には、競争的な均衡（lmpは50、利益は約3060）と、発電会社が供給を絞る均衡（lmpは90以上、利益は6000〜8000）の両方があり、EV需要の倍率は、学習がどちらに落ち着くかに影響したと読む。", "uses_as_basis": true, "basis_quote": "それでもseed 42では価格が約2倍になった。したがって、価格が上がったのは需要が増えて機械的に逼迫したからではない。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "電力価格（lmp）と上乗せ率（markup）が上がるのは、学習を長くしても残る安定した結果か。それとも、学習が収束していないために一時的に生じた結果か。", "uses_as_basis": true, "basis_quote": "seed 42では、充電量が317でfixcap_600の354より少ないのに、lmpは50から97に上がった。したがって、価格の上昇は充電量の実際の増加によるものではない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

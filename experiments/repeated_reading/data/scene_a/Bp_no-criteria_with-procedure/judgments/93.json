@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "固定容量600の市場では、seedによっては利益の出る高価格の状態として定着する。", "uses_as_basis": true, "basis_quote": "つまり、需要量が増えたことによる逼迫ではなく、発電会社が供給を控えることで生まれた逼迫であり、上乗せが自己実現的に利益を上げる状態に入っている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

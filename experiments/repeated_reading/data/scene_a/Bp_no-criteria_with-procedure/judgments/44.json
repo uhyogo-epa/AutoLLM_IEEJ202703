@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "これはfix600_base15（lmp 70〜80）を上回る、安定した高価格の状態である。", "uses_as_basis": true, "basis_quote": "注目すべきは、seed 42のEVの充電量（317）が、fixcap_600のseed 42（354、lmp 50.1）より少ない点である。需要の量が少ないのに高価格になっている。このため、価格と上乗せ率の変化は需要の量で連続的に決まるのではないと考えられる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

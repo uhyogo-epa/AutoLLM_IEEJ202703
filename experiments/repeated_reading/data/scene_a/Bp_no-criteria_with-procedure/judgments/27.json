@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "EV需要の増加が生む安定した市場支配力なのか、高いEV需要で起きる学習の不安定さや履歴効果（初期の逼迫で覚えた高い上乗せがそのまま残る）による一時的なものなのかを確かめる。", "uses_as_basis": true, "basis_quote": "重要なのは、EVの充電量の合計がfixcap_600とほぼ同じか少ないのにlmpとmarkupが上がった点である。したがって、この上昇を『EV需要の増加が余力を使い切った結果』と読むことはできない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

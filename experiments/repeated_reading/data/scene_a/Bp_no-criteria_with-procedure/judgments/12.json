@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "これは学習が進んでも残る安定した結果か、それとも未収束の途中経過か。", "uses_as_basis": true, "basis_quote": "実際には、seed 42で88〜97（h2で97、markupは2.0・1.6・1.6、ni_genは0.91）と大きく上がった。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

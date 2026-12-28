@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "発電会社が供給を絞り、固定の発電所を上限に押し上げる市場支配力の行使が、比較的安定して成立している。", "uses_as_basis": true, "basis_quote": "したがって、d_max_scale=2 による価格と上乗せの上昇は、物理的な需要量の増加ではなく、潜在需要の増加と学習の動き（発電会社の協調的な出し惜しみと、充電所の価格の張り付き）を通じて生じている。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

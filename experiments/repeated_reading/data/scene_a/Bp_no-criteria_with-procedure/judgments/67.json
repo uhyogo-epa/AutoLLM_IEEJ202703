@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "この上昇は、学習を十分に長くしても残る安定した均衡なのか。それとも、EV需要の増加で学習が不安定になり、まだ収束していない途中の状態なのか。", "uses_as_basis": true, "basis_quote": "つまり、EVの充電量が増えたから価格が上がったのではない。発電会社が上乗せして入札を50より上げると、固定の発電所が600の上限まで先に使われ、残りの需要を発電会社3社が高い価格で分け合う状態になっている。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

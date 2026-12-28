@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42（h2）では、lmpが97、markupが2.0・1.6・1.6、ni_genが0.91で、ほぼ均衡した高い上乗せの状態になった。", "uses_as_basis": true, "basis_quote": "固定の発電所が600の上限まで発電し、残る需要約317を、上乗せした発電会社が高い価格で供給していた。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

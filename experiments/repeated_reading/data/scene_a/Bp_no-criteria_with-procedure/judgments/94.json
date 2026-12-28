@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "d_max_scale=2によって学習が乱れたことで、別の状態に移った可能性がある。", "uses_as_basis": true, "basis_quote": "需要が実際に増えていないのにlmpが上がったseedがあった（seed 42のh2で97、seed 123のh2で62）。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

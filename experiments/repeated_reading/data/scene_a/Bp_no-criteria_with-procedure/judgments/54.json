@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42では利益が約3060から6600〜8400に増え、ni_genも0.91あるため、一定の安定性がある。", "uses_as_basis": true, "basis_quote": "発電会社が出力を絞り、固定発電所を上限まで使わせて、自分たちが価格を決める状態に移ったためである。この状態は固定容量600なら原理的に取りうるものである。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

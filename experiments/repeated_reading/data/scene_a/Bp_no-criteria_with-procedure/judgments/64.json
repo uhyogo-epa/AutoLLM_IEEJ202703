@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "発電会社が発電量を絞って固定の発電所を限界電源にする『出し惜しみ均衡』として安定するのか、それとも探索ノイズが0になった直後の未収束による一時的なものか。", "uses_as_basis": true, "basis_quote": "つまり、この価格上昇は需要の不足によるものではない。発電会社がmarkupを1.6〜2.0にして発電量を72〜115に絞り、固定の発電所を上限に達させて価格を引き上げた結果である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

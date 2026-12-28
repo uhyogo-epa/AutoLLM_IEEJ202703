@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "fixcap_600では競争的な均衡に、fix600_dmax2のseed 42では上乗せの均衡に収束したと読める。", "uses_as_basis": true, "basis_quote": "EV需要の増加は、実際の負荷を増やしたことではなく、学習の途中で一時的に大きな需要を生み、上乗せの均衡に入りやすくしたことで効いた可能性がある。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}
