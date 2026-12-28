@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "seed 42ではlmpが88〜97、markupが1.5〜2.0、ni_genが0.86〜0.91で、発電会社が供給を絞って高い価格を保つ状態がかなり安定していた。", "uses_as_basis": true, "basis_quote": "それにもかかわらず、seed 42では高い価格の状態に入った。したがって、価格の上昇は実際の充電量の増加そのもので決まるのではない。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

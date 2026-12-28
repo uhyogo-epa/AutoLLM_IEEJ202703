@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "学習が収束していないために生じた一時的な状態か。学習を600エピソードに延ばし、markup・lmp・ni_genが同じ値に落ち着くかを確かめる。", "uses_as_basis": true, "basis_quote": "このため、d_max_scale=2による価格と上乗せ率の上昇は、需要の増加による効果ではなく、学習が不安定なために生じた可能性が高い。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

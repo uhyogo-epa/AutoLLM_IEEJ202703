@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "学習を長くしても、この上昇は安定した均衡として残るか。それとも学習が収束していないための一時的な状態で、長く学習すると基準と同じ競争的な状態（lmp 50、markup 0）に戻るか。", "uses_as_basis": true, "basis_quote": "それでも価格と上乗せ率が上がった。需要の量が増えたことで価格が上がったとは考えにくい。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

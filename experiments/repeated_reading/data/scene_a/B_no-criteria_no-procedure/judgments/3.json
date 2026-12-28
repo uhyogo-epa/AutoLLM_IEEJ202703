@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "発電会社が供給を約210絞ったことで固定の発電所が上限に達し、ni_gen は0.91とほぼ安定していた。", "uses_as_basis": true, "basis_quote": "余力が約235に縮んだ市場で、発電会社が供給を絞る戦略に到達したかどうかで決まっていると読める。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

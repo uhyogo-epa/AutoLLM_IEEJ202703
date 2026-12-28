@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "発電量を絞る均衡にかなり近い状態と読める。", "uses_as_basis": true, "basis_quote": "(2) 余力が小さい市場（固定容量600）では、EV需要を2倍にすると、3つのseedのうち1〜2つで lmp が12〜47、markup が1〜2上がる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

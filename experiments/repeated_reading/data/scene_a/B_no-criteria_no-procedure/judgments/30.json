@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "これは、発電を控えて価格を上げる均衡に入ったものと読める。", "uses_as_basis": true, "basis_quote": "lmp の上昇は、EVの充電量が増えたこと自体ではなく、EV需要の潜在量が増えたことで起きている可能性がある。潜在量が増えると、需要が価格に反応しにくくなる、あるいは充電所が上限価格150に張り付く状態が変わり、発電会社が発電を控えて価格を上げる均衡が選ばれやすくなる、という仮説である。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

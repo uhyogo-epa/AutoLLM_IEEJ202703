@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "高い電力価格と上乗せ率は、学習が進めば安定して残る均衡なのか、それとも学習途中の不安定な状態なのか。", "uses_as_basis": true, "basis_quote": "seed 42のmw_totalは249〜317で、fixcap_600のseed 42（約355）より小さい。それでもlmpは50から97に上がった。つまり、lmpの上昇は需要量の増加では説明できず、発電会社がそろって上乗せし、固定の発電所が上限に達したことによると読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "lmp が上がるかどうかは負荷の大きさではなく、発電会社が発電抑制の均衡に入るかどうかで決まり、seed に依存する。", "uses_as_basis": true, "basis_quote": "EV需要の増加は、価格に反応して自ら抑えられるため、実際の負荷をあまり増やさない。lmp が上がるかどうかは負荷の大きさではなく、発電会社が発電抑制の均衡に入るかどうかで決まり、seed に依存する。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

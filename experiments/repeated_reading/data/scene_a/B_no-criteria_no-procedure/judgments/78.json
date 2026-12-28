@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "これは学習の経路に依存する別の均衡、または収束していない状態の可能性がある。", "uses_as_basis": true, "basis_quote": "したがって、fix600_dmax2 で価格が上がったのは、需要量の増加による逼迫ではない。発電会社が供給を絞り、固定の発電所を上限まで使い切らせた結果である。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

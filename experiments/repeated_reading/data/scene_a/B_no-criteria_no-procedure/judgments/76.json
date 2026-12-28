@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "これは学習が収束した後も残る均衡か。それとも、探索期の大きなEV需要の中で学んだ高い上乗せが、収束しきらずに残った一時的な状態か。", "uses_as_basis": true, "basis_quote": "したがって、lmpが上がったのはEVの需要量が増えたからではない。発電会社が高い上乗せで供給を絞り、固定の発電所が上限に達して、発電会社が価格を決める状態に移ったためと読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

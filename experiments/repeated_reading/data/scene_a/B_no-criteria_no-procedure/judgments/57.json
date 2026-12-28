@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "ただし、fix600_dmax2の結果が収束したものかどうかを確かめてからでないと、EV固有の効果について結論は出せない。", "uses_as_basis": true, "basis_quote": "それにもかかわらず、seed 42ではlmpが88〜97、markupが1.6〜2.0に上がった（ni_genは0.86〜0.91）。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

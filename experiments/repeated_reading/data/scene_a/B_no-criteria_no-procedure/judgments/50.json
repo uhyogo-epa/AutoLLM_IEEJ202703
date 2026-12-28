@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42 では lmp が88〜97、markup が1.5〜2.0、発電会社の利益が5000〜8000で、ni_gen は0.86〜0.91とほぼ均衡に近い高価格の状態になった。", "uses_as_basis": true, "basis_quote": "したがって、seed 42 の高価格は「EV需要が増えて供給が逼迫した」結果ではない。似た総需要の下で、協調的な高上乗せの状態が選ばれた結果である可能性が高い。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

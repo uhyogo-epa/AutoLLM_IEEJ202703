@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "固定の発電所が上限600に達し、発電会社が価格を決める、供給を絞った状態が比較的安定していた。", "uses_as_basis": true, "basis_quote": "したがって、lmp の上昇はEV需要の増加量によって逼迫したためではなく、発電会社の供給の絞り込みで固定の発電所が上限に達したためである。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

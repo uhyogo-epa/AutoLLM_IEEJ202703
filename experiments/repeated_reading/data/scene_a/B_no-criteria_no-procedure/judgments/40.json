@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42（h2）は、lmp 97、markup 1.6〜2.0、発電量の合計315、固定の発電所が上限、ni_gen 0.91で、ほぼ安定して供給を絞った状態だった。", "uses_as_basis": true, "basis_quote": "固定の発電所の余力が小さい市場で、発電会社が供給を絞る状態に入れるかどうかが、価格を決めていると読む。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

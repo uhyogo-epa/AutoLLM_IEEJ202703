@@ -1,0 +1,1 @@
+{"settled": "A", "settled_quote": "seed 42はh2でlmp 97、markupは2.0・1.58・1.61、ni_genは0.91で、供給を絞る均衡に入った。", "uses_as_basis": true, "basis_quote": "(2) 固定の発電所の容量が小さく、残余需要が大きい市場では、高価格の均衡（lmp +10〜+47、markup 1〜2）が生じうる。ただし、それに入るかどうかはseedに強く依存する。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

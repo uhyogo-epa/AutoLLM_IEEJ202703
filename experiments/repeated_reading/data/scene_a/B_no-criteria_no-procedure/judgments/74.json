@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "その場合の上昇は需要の量そのものではなく、発電会社が発電を絞る均衡に移るかどうか（seedに依存する複数均衡）で決まる。", "uses_as_basis": true, "basis_quote": "seed 42（lmp 97、markup 1.6〜2.0、利益 6600〜8400、ni_gen 0.91）と seed 123 の h2（lmp 62）では、発電会社が発電を絞って固定の発電所を上限に追い込み、価格が上がった。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

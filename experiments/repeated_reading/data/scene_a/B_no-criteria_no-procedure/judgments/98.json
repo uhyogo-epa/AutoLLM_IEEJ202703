@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_genは0.86〜0.91と比較的高く、供給を絞る高価格の状態がある程度安定していた。", "uses_as_basis": true, "basis_quote": "したがって、上乗せと価格上昇は実際に増えた充電量によるものではない。EVの潜在需要が大きいこと（d_max_scale=2）が学習の経路を変え、発電会社が供給を絞る高価格の状態に入りやすくした可能性がある。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

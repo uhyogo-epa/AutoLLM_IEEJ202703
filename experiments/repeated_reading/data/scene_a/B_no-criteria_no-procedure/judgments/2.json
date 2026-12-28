@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "これは、需要が増えた結果ではなく、高い上乗せの均衡が選ばれた結果に見える。", "uses_as_basis": true, "basis_quote": "これは、需要が増えた結果ではなく、高い上乗せの均衡が選ばれた結果に見える。固定容量600では、発電会社が上乗せすると固定の発電所が上限に達し、発電会社が価格を決める状態になる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

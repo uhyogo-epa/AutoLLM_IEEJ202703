@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "価格の上昇は、増えたEV需要が押し上げたものではなく、学習中（探索の段階）の需要の変動や上乗せの経路依存によって生じた均衡と読むのが妥当である。", "uses_as_basis": true, "basis_quote": "seed 42では、lmpが88〜97、markupが1.5〜2.0、ni_genが0.86〜0.91で、明確に逼迫し、市場支配力が行使されていた。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

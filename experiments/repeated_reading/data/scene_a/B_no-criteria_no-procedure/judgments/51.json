@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42 で lmp が88→97、markup が1.6〜2.0、ni_gen が0.86〜0.91で、比較的安定した『供給を絞る』状態になった。", "uses_as_basis": true, "basis_quote": "つまり、価格上昇は『需要量の増加で固定の発電所が足りなくなる』という単純な仕組みでは説明できない。固定容量を600に絞ると、発電会社が供給を絞っても固定の発電所が埋め合わせられず、残余需要に対して上乗せできる余地が生まれる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

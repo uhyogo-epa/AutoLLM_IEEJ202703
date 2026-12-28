@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "d_max_scale=2はEV需要の量ではなく、学習の経路を変えることで、供給を絞る均衡に入りやすくしている可能性がある。", "uses_as_basis": true, "basis_quote": "発電会社がmarkupを1.5〜2に上げて供給を絞り（seed 42で3社の発電量の合計は約315、fixcap_600では約508）、固定の発電所が上限600に達したためである。つまり、価格を上げたのは発電会社の行動の変化で、EVの需要量の増加ではない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

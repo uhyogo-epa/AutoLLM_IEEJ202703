@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42 だけが lmp 88〜97、markup 1.5〜2.0、ni_gen 0.86〜0.91 で、比較的安定した高価格の状態になった。", "uses_as_basis": true, "basis_quote": "注目すべき点は、fix600_dmax2 の mw_total（199〜338）が fixcap_600（280〜356）とほぼ同じか少ないことである。それにもかかわらず、seed 42 では価格が大きく上がった。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

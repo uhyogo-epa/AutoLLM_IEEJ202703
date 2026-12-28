@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "それとも学習が収束していないための一時的な状態で、長く学習すればlmp 50、markup 0の競争的な均衡に戻るか。", "uses_as_basis": true, "basis_quote": "EVの充電量はfixcap_600と比べてほとんど増えておらず、上昇の原因は需要量の増加ではない。発電会社の上乗せによって固定の発電所が上限に押し上げられたことが原因と考えられる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

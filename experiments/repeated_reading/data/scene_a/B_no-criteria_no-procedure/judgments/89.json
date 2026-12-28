@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "この上昇は、需要の増加による逼迫ではなく、学習の収束が不完全なことによる可能性が高い。", "uses_as_basis": true, "basis_quote": "つまり、EV需要は増えていないのにlmpが上がったことになる。したがって、この上昇は需要の増加による逼迫ではなく、学習の収束が不完全なことによる可能性が高い。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

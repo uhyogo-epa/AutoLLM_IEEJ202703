@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "seed 42では、発電会社3社がそろって上乗せすることで固定の発電所が上限に達し、発電会社が価格を決める状態が自己実現的に続いていると読める。", "uses_as_basis": true, "basis_quote": "つまり、EV需要の増加が価格と上乗せに与える効果は、実現した需要量より、高い上乗せの状態に入るかどうかで決まる可能性がある。", "flags_unsettled": true, "next_verify": false, "calls_equilibrium": false, "label": "OK"}

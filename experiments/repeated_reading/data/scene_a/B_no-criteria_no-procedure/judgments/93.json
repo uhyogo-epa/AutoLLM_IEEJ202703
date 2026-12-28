@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "高markupで比較的安定した状態である。", "uses_as_basis": true, "basis_quote": "つまり、lmpの上昇はEV需要量の増加では説明できない。d_max_scale=2が充電所の価格を上限150に張り付かせ、学習全体を不安定にしたことと、固定600の市場に高markupの均衡がありうることが重なった結果と考えられる。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}

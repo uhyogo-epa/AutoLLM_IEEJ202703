@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "ただし、上乗せ率の上昇が均衡として成り立つかどうかは未確認である。", "uses_as_basis": true, "basis_quote": "したがって、seed 42のlmp上昇は、需要が増えて供給が逼迫したことによるものではない。発電会社の入札が50を超えたことで、固定の発電所が先に上限まで使われ、残りの需要を発電会社が高値で分け合う状態に入ったためと考えられる。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

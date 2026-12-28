@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "発電会社が出力を絞り、固定の発電所の不足分を自社の高い入札で埋める状態が、ni_genが約0.9の比較的安定した形で成立していた。", "uses_as_basis": true, "basis_quote": "EV需要増の場合は価格上昇が需要量の増加ではなく、学習の結果として高い上乗せが維持されることで起きている可能性がある。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

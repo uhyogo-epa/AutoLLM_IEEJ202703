@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "電力価格への影響は需要増加そのものより均衡の選ばれ方に左右される、と読む。", "uses_as_basis": true, "basis_quote": "seed 42 の価格上昇は需要の増加によるものではなく、発電会社の出し惜しみによるもので、学習経路に依存している可能性が高い。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

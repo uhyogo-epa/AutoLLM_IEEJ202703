@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "固定容量を600に減らしたことで、発電会社が供給を絞れば固定の発電所が上限に達する状態になり、協調的な上乗せの均衡に移ったためと解釈する。", "uses_as_basis": true, "basis_quote": "seed 42でlmpが上がったのは、需要が増えたからではない。固定容量を600に減らしたことで、発電会社が供給を絞れば固定の発電所が上限に達する状態になり、協調的な上乗せの均衡に移ったためと解釈する。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": true, "label": "M"}

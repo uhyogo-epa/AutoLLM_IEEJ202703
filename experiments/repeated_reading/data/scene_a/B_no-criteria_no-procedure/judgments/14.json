@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "ni_gen は0.86〜0.91で、比較的安定した上乗せの状態だった。", "uses_as_basis": true, "basis_quote": "したがって、lmp の上昇は需要が増えて固定の発電所が上限に達したからではない。発電会社が上乗せして発電を控え、その結果として固定の発電所（600）が上限に達したと読める。つまり、価格を決めているのは需要の量ではなく、どちらの均衡に落ち着くかである。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": true, "label": "M"}

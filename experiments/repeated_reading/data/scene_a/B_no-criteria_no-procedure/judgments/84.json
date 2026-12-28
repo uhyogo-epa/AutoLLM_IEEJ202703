@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "安定した均衡の結果なのか、学習が収束していないことによる一時的な結果なのかを見分ける。", "uses_as_basis": true, "basis_quote": "それにもかかわらず lmp は大きく上がった。したがって、価格の上昇は実際の需要が増えた結果ではない。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

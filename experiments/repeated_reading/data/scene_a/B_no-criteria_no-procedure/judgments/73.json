@@ -1,0 +1,1 @@
+{"settled": "D", "settled_quote": "この状態は、学習を長くしても残る安定した市場支配力の均衡か。それとも、ni_genが低い（0.56〜0.91）ことが示すとおり、学習が収束する途中の一時的な状態か。", "uses_as_basis": true, "basis_quote": "seed 42ではlmpが97に上がり、markupは1.5〜2.0になった。発電会社の発電量は87〜115で、175より少ない。発電会社が供給を絞った結果、固定の発電所が上限に達し、価格が上がったと読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

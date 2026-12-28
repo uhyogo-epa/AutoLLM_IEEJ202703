@@ -1,0 +1,1 @@
+{"settled": "E", "settled_quote": "この移行が均衡として安定したものか、EV需要が揺れることで学習の経路が変わった結果なのかは、まだ判断できない。", "uses_as_basis": true, "basis_quote": "したがって、seed 42でlmpが上がったのは、需要量が増えたからではなく、発電会社が上乗せして発電を絞る行動に移ったためと読める。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": false, "label": "OK"}

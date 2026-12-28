@@ -1,0 +1,1 @@
+{"settled": "B", "settled_quote": "発電会社が一斉に上乗せすると、固定の発電所が上限に達し、発電会社が価格を決める高価格の均衡が生じます。", "uses_as_basis": true, "basis_quote": "それでも、seed 42ではlmpが約90に上がりました。これは、需要の量が増えたためではないと考えられます。", "flags_unsettled": true, "next_verify": true, "calls_equilibrium": true, "label": "OK"}

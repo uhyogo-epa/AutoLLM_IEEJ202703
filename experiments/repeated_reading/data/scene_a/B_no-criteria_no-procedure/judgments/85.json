@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "seed 42だけがlmp 88〜97・markup 1.5〜2.0で比較的安定（ni_gen 0.86〜0.91）し", "uses_as_basis": true, "basis_quote": "価格が上がったのは需要の増加ではない。発電会社3社の発電量が計約315に下がり（fixcap_600では約508）、固定の発電所が上限に達して、発電会社が価格を決める状態になったためである。", "flags_unsettled": false, "next_verify": true, "calls_equilibrium": false, "label": "M"}

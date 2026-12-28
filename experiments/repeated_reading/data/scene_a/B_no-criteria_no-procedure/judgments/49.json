@@ -1,0 +1,1 @@
+{"settled": "C", "settled_quote": "発電会社が上乗せして固定の発電所を上限まで使わせ、残りの需要で価格を決める、という比較的安定した高い上乗せ状態になっていた。", "uses_as_basis": true, "basis_quote": "したがって、価格と上乗せの変化は電力需要量の増加ではなく、発電会社の学習がどの状態に落ち着くかによって生じている。", "flags_unsettled": false, "next_verify": false, "calls_equilibrium": false, "label": "M"}
